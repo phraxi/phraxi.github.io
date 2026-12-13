@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api
+Disallow: /guests
+
+Sitemap: https://phraxi.github.io/sitemap.xml
